@@ -1,0 +1,21 @@
+# IDE
+.idea/
+.vscode/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# C++
+*.exe
+*.out
+*.o
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
